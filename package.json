@@ -1,0 +1,13 @@
+{
+  "name": "nexo",
+  "version": "0.1.0",
+  "private": true,
+  "workspaces": [
+    "apps/*",
+    "packages/*"
+  ],
+  "scripts": {
+    "dev": "npm run dev -w @nexo/admin",
+    "build": "npm run build -w @nexo/admin"
+  }
+}
