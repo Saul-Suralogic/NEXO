@@ -9,3 +9,6 @@ DOF 03-03-2026 y 01-05-2026: jornada ordinaria semanal 48/46/44/42/40 h para 202
 
 ## Prioridad
 MVP: perfiles, centros, horarios, registro PIN, cálculo y alertas, autorización de extras, reportes y auditoría. Después: QR, autoservicio, vacaciones, geolocalización, offline, nómina, biometría y facturación SaaS según validación comercial. No almacenar biometría en demo.
+
+## Navegación MVP aprobada en alcance
+Dashboard, Asistencia, Empleados, Horarios y turnos, Jornadas, Horas extras, Incidencias (incluye vacaciones y permisos), Centros de trabajo (incluye departamentos), Reportes y Configuración. Nómina se difiere; auditoría permanece transversal sin módulo propio. La reforma se aplica internamente mediante reglas vigentes, sin protagonismo visual en el dashboard. La demo usa enero de 2027; producción debe determinar reglas por fecha y condiciones aplicables.
